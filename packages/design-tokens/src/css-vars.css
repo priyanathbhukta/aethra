@@ -1,0 +1,391 @@
+/**
+ * AETHRA Design Tokens - CSS Custom Properties
+ * Generated from tokens.json - Single source of truth
+ * Import this file in your global CSS to access all design tokens as CSS variables
+ */
+
+/* ============================================================================
+   Primitive Color Tokens
+   ============================================================================ */
+:root {
+  /* Main Website Primitives */
+  --aethra-color-primitive-charcoal: #0A0F0E;
+  --aethra-color-primitive-aethraGreen: #00C987;
+  --aethra-color-primitive-solarGold: #F97316;
+  --aethra-color-primitive-warmWhite: #FEFEFE;
+
+  /* Vendor Portal Primitives */
+  --aethra-color-primitive-vendorBg: #0D1117;
+  --aethra-color-primitive-vendorCard: #161B22;
+
+  /* Admin Portal Primitives */
+  --aethra-color-primitive-adminWhite: #FFFFFF;
+  --aethra-color-primitive-adminSubtle: #F3F4F6;
+
+  /* Shared Primitives */
+  --aethra-color-primitive-criticalRed: #DC2626;
+  --aethra-color-primitive-successGreen: #00C987;
+  --aethra-color-primitive-gray50: #F9FAFB;
+  --aethra-color-primitive-gray100: #F3F4F6;
+  --aethra-color-primitive-gray200: #E5E7EB;
+  --aethra-color-primitive-gray300: #D1D5DB;
+  --aethra-color-primitive-gray400: #9CA3AF;
+  --aethra-color-primitive-gray500: #6B7280;
+  --aethra-color-primitive-gray600: #4B5563;
+  --aethra-color-primitive-gray700: #374151;
+  --aethra-color-primitive-gray800: #1F2937;
+  --aethra-color-primitive-gray900: #111827;
+  --aethra-color-primitive-gray950: #030712;
+
+  /* ============================================================================
+     Semantic Color Tokens - Main Website (Light Theme)
+     ============================================================================ */
+  --aethra-color-main-background: var(--aethra-color-primitive-warmWhite);
+  --aethra-color-main-foreground: var(--aethra-color-primitive-charcoal);
+  --aethra-color-main-primary: var(--aethra-color-primitive-aethraGreen);
+  --aethra-color-main-primaryHover: #00B077;
+  --aethra-color-main-accent: var(--aethra-color-primitive-solarGold);
+  --aethra-color-main-accentHover: #E06514;
+  --aethra-color-main-border: var(--aethra-color-primitive-gray300);
+  --aethra-color-main-card: var(--aethra-color-primitive-warmWhite);
+  --aethra-color-main-muted: var(--aethra-color-primitive-gray100);
+
+  /* ============================================================================
+     Semantic Color Tokens - Vendor Portal (Dark Theme)
+     ============================================================================ */
+  --aethra-color-vendor-background: var(--aethra-color-primitive-vendorBg);
+  --aethra-color-vendor-foreground: var(--aethra-color-primitive-warmWhite);
+  --aethra-color-vendor-primary: var(--aethra-color-primitive-aethraGreen);
+  --aethra-color-vendor-primaryHover: #00B077;
+  --aethra-color-vendor-warning: var(--aethra-color-primitive-solarGold);
+  --aethra-color-vendor-warningHover: #E06514;
+  --aethra-color-vendor-card: var(--aethra-color-primitive-vendorCard);
+  --aethra-color-vendor-border: #30363D;
+  --aethra-color-vendor-muted: #21262D;
+
+  /* ============================================================================
+     Semantic Color Tokens - Admin Portal (Clinical Theme)
+     ============================================================================ */
+  --aethra-color-admin-background: var(--aethra-color-primitive-adminWhite);
+  --aethra-color-admin-foreground: var(--aethra-color-primitive-charcoal);
+  --aethra-color-admin-primary: var(--aethra-color-primitive-aethraGreen);
+  --aethra-color-admin-primaryHover: #00B077;
+  --aethra-color-admin-critical: var(--aethra-color-primitive-criticalRed);
+  --aethra-color-admin-criticalHover: #B91C1C;
+  --aethra-color-admin-success: var(--aethra-color-primitive-successGreen);
+  --aethra-color-admin-successHover: #00B077;
+  --aethra-color-admin-card: var(--aethra-color-primitive-adminWhite);
+  --aethra-color-admin-border: var(--aethra-color-primitive-gray200);
+  --aethra-color-admin-muted: var(--aethra-color-primitive-adminSubtle);
+
+  /* ============================================================================
+     Spacing Tokens
+     ============================================================================ */
+  --aethra-spacing-primitive-0: 0;
+  --aethra-spacing-primitive-1: 0.25rem;
+  --aethra-spacing-primitive-2: 0.5rem;
+  --aethra-spacing-primitive-3: 0.75rem;
+  --aethra-spacing-primitive-4: 1rem;
+  --aethra-spacing-primitive-5: 1.25rem;
+  --aethra-spacing-primitive-6: 1.5rem;
+  --aethra-spacing-primitive-8: 2rem;
+  --aethra-spacing-primitive-10: 2.5rem;
+  --aethra-spacing-primitive-12: 3rem;
+  --aethra-spacing-primitive-16: 4rem;
+  --aethra-spacing-primitive-20: 5rem;
+  --aethra-spacing-primitive-24: 6rem;
+  --aethra-spacing-primitive-32: 8rem;
+
+  --aethra-spacing-semantic-none: var(--aethra-spacing-primitive-0);
+  --aethra-spacing-semantic-xs: var(--aethra-spacing-primitive-1);
+  --aethra-spacing-semantic-sm: var(--aethra-spacing-primitive-2);
+  --aethra-spacing-semantic-md: var(--aethra-spacing-primitive-4);
+  --aethra-spacing-semantic-lg: var(--aethra-spacing-primitive-6);
+  --aethra-spacing-semantic-xl: var(--aethra-spacing-primitive-8);
+  --aethra-spacing-semantic-2xl: var(--aethra-spacing-primitive-12);
+  --aethra-spacing-semantic-3xl: var(--aethra-spacing-primitive-16);
+  --aethra-spacing-semantic-4xl: var(--aethra-spacing-primitive-24);
+
+  /* ============================================================================
+     Typography Tokens
+     ============================================================================ */
+  --aethra-fontFamily-display-main: 'Space Grotesk', sans-serif;
+  --aethra-fontFamily-display-vendor: 'Space Grotesk', sans-serif;
+  --aethra-fontFamily-display-admin: 'IBM Plex Sans', sans-serif;
+
+  --aethra-fontFamily-ui-main: 'Inter', sans-serif;
+  --aethra-fontFamily-ui-vendor: 'Inter', sans-serif;
+  --aethra-fontFamily-ui-admin: 'IBM Plex Sans', sans-serif;
+
+  --aethra-fontFamily-mono-main: 'JetBrains Mono', monospace;
+  --aethra-fontFamily-mono-vendor: 'JetBrains Mono', monospace;
+  --aethra-fontFamily-mono-admin: 'JetBrains Mono', monospace;
+
+  /* Font Sizes - Primitive */
+  --aethra-fontSize-primitive-xs: 0.75rem;
+  --aethra-fontSize-primitive-xs-lineHeight: 1rem;
+  --aethra-fontSize-primitive-sm: 0.875rem;
+  --aethra-fontSize-primitive-sm-lineHeight: 1.25rem;
+  --aethra-fontSize-primitive-base: 1rem;
+  --aethra-fontSize-primitive-base-lineHeight: 1.5rem;
+  --aethra-fontSize-primitive-lg: 1.125rem;
+  --aethra-fontSize-primitive-lg-lineHeight: 1.75rem;
+  --aethra-fontSize-primitive-xl: 1.25rem;
+  --aethra-fontSize-primitive-xl-lineHeight: 1.75rem;
+  --aethra-fontSize-primitive-2xl: 1.5rem;
+  --aethra-fontSize-primitive-2xl-lineHeight: 2rem;
+  --aethra-fontSize-primitive-3xl: 1.875rem;
+  --aethra-fontSize-primitive-3xl-lineHeight: 2.25rem;
+  --aethra-fontSize-primitive-4xl: 2.25rem;
+  --aethra-fontSize-primitive-4xl-lineHeight: 2.5rem;
+  --aethra-fontSize-primitive-5xl: 3rem;
+  --aethra-fontSize-primitive-5xl-lineHeight: 1;
+  --aethra-fontSize-primitive-6xl: 3.75rem;
+  --aethra-fontSize-primitive-6xl-lineHeight: 1;
+
+  /* Font Sizes - Semantic */
+  --aethra-fontSize-semantic-caption: var(--aethra-fontSize-primitive-xs);
+  --aethra-fontSize-semantic-caption-lineHeight: var(--aethra-fontSize-primitive-xs-lineHeight);
+  --aethra-fontSize-semantic-body-sm: var(--aethra-fontSize-primitive-sm);
+  --aethra-fontSize-semantic-body-sm-lineHeight: var(--aethra-fontSize-primitive-sm-lineHeight);
+  --aethra-fontSize-semantic-body: var(--aethra-fontSize-primitive-base);
+  --aethra-fontSize-semantic-body-lineHeight: var(--aethra-fontSize-primitive-base-lineHeight);
+  --aethra-fontSize-semantic-body-lg: var(--aethra-fontSize-primitive-lg);
+  --aethra-fontSize-semantic-body-lg-lineHeight: var(--aethra-fontSize-primitive-lg-lineHeight);
+  --aethra-fontSize-semantic-heading-sm: var(--aethra-fontSize-primitive-xl);
+  --aethra-fontSize-semantic-heading-sm-lineHeight: var(--aethra-fontSize-primitive-xl-lineHeight);
+  --aethra-fontSize-semantic-heading: var(--aethra-fontSize-primitive-2xl);
+  --aethra-fontSize-semantic-heading-lineHeight: var(--aethra-fontSize-primitive-2xl-lineHeight);
+  --aethra-fontSize-semantic-heading-lg: var(--aethra-fontSize-primitive-3xl);
+  --aethra-fontSize-semantic-heading-lg-lineHeight: var(--aethra-fontSize-primitive-3xl-lineHeight);
+  --aethra-fontSize-semantic-heading-xl: var(--aethra-fontSize-primitive-4xl);
+  --aethra-fontSize-semantic-heading-xl-lineHeight: var(--aethra-fontSize-primitive-4xl-lineHeight);
+  --aethra-fontSize-semantic-display: var(--aethra-fontSize-primitive-5xl);
+  --aethra-fontSize-semantic-display-lineHeight: var(--aethra-fontSize-primitive-5xl-lineHeight);
+  --aethra-fontSize-semantic-display-lg: var(--aethra-fontSize-primitive-6xl);
+  --aethra-fontSize-semantic-display-lg-lineHeight: var(--aethra-fontSize-primitive-6xl-lineHeight);
+
+  /* Font Weights */
+  --aethra-fontWeight-normal: 400;
+  --aethra-fontWeight-medium: 500;
+  --aethra-fontWeight-semibold: 600;
+  --aethra-fontWeight-bold: 700;
+
+  /* Letter Spacing */
+  --aethra-letterSpacing-tight: -0.02em;
+  --aethra-letterSpacing-normal: 0;
+  --aethra-letterSpacing-wide: 0.02em;
+
+  /* ============================================================================
+     Motion Tokens
+     ============================================================================ */
+  --aethra-duration-instant: 0ms;
+  --aethra-duration-fast: 150ms;
+  --aethra-duration-normal: 250ms;
+  --aethra-duration-slow: 350ms;
+  --aethra-duration-slower: 500ms;
+
+  --aethra-easing-linear: linear;
+  --aethra-easing-easeIn: cubic-bezier(0.4, 0, 1, 1);
+  --aethra-easing-easeOut: cubic-bezier(0, 0, 0.2, 1);
+  --aethra-easing-easeInOut: cubic-bezier(0.4, 0, 0.2, 1);
+  --aethra-easing-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ============================================================================
+     Shadow Tokens
+     ============================================================================ */
+  --aethra-shadow-primitive-none: none;
+  --aethra-shadow-primitive-xs: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --aethra-shadow-primitive-sm: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --aethra-shadow-primitive-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --aethra-shadow-primitive-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --aethra-shadow-primitive-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --aethra-shadow-primitive-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+  --aethra-shadow-primitive-inner: inset 0 2px 4px 0 rgb(0 0 0 / 0.05);
+
+  --aethra-shadow-semantic-card: var(--aethra-shadow-primitive-sm);
+  --aethra-shadow-semantic-card-hover: var(--aethra-shadow-primitive-md);
+  --aethra-shadow-semantic-dropdown: var(--aethra-shadow-primitive-lg);
+  --aethra-shadow-semantic-modal: var(--aethra-shadow-primitive-xl);
+  --aethra-shadow-semantic-toast: var(--aethra-shadow-primitive-lg);
+
+  /* ============================================================================
+     Z-Index Tokens
+     ============================================================================ */
+  --aethra-zIndex-primitive-hide: -1;
+  --aethra-zIndex-primitive-base: 0;
+  --aethra-zIndex-primitive-dropdown: 1000;
+  --aethra-zIndex-primitive-sticky: 1100;
+  --aethra-zIndex-primitive-overlay: 1200;
+  --aethra-zIndex-primitive-modal: 1300;
+  --aethra-zIndex-primitive-popover: 1400;
+  --aethra-zIndex-primitive-tooltip: 1500;
+  --aethra-zIndex-primitive-toast: 1600;
+
+  --aethra-zIndex-semantic-header: var(--aethra-zIndex-primitive-sticky);
+  --aethra-zIndex-semantic-sidebar: var(--aethra-zIndex-primitive-overlay);
+  --aethra-zIndex-semantic-modal-backdrop: var(--aethra-zIndex-primitive-modal);
+  --aethra-zIndex-semantic-modal-content: var(--aethra-zIndex-primitive-modal);
+  --aethra-zIndex-semantic-popover: var(--aethra-zIndex-primitive-popover);
+  --aethra-zIndex-semantic-tooltip: var(--aethra-zIndex-primitive-tooltip);
+  --aethra-zIndex-semantic-toast: var(--aethra-zIndex-primitive-toast);
+
+  /* ============================================================================
+     Border Radius Tokens
+     ============================================================================ */
+  --aethra-borderRadius-primitive-none: 0;
+  --aethra-borderRadius-primitive-sm: 0.25rem;
+  --aethra-borderRadius-primitive-md: 0.375rem;
+  --aethra-borderRadius-primitive-lg: 0.5rem;
+  --aethra-borderRadius-primitive-xl: 0.75rem;
+  --aethra-borderRadius-primitive-2xl: 1rem;
+  --aethra-borderRadius-primitive-full: 9999px;
+
+  --aethra-borderRadius-semantic-button: var(--aethra-borderRadius-primitive-md);
+  --aethra-borderRadius-semantic-card: var(--aethra-borderRadius-primitive-lg);
+  --aethra-borderRadius-semantic-input: var(--aethra-borderRadius-primitive-md);
+  --aethra-borderRadius-semantic-badge: var(--aethra-borderRadius-primitive-full);
+
+  /* ============================================================================
+     Breakpoint Tokens
+     ============================================================================ */
+  --aethra-breakpoint-sm: 640px;
+  --aethra-breakpoint-md: 768px;
+  --aethra-breakpoint-lg: 1024px;
+  --aethra-breakpoint-xl: 1280px;
+  --aethra-breakpoint-2xl: 1536px;
+}
+
+/* ============================================================================
+   Theme Application Classes
+   Apply these classes to the root element to activate a theme
+   ============================================================================ */
+
+/* Main Website Theme (Light) */
+.theme-main {
+  --aethra-color-background: var(--aethra-color-main-background);
+  --aethra-color-foreground: var(--aethra-color-main-foreground);
+  --aethra-color-primary: var(--aethra-color-main-primary);
+  --aethra-color-primary-hover: var(--aethra-color-main-primaryHover);
+  --aethra-color-accent: var(--aethra-color-main-accent);
+  --aethra-color-accent-hover: var(--aethra-color-main-accentHover);
+  --aethra-color-border: var(--aethra-color-main-border);
+  --aethra-color-card: var(--aethra-color-main-card);
+  --aethra-color-muted: var(--aethra-color-main-muted);
+
+  --aethra-fontFamily-display: var(--aethra-fontFamily-display-main);
+  --aethra-fontFamily-ui: var(--aethra-fontFamily-ui-main);
+  --aethra-fontFamily-mono: var(--aethra-fontFamily-mono-main);
+}
+
+/* Vendor Portal Theme (Dark) */
+.theme-vendor {
+  --aethra-color-background: var(--aethra-color-vendor-background);
+  --aethra-color-foreground: var(--aethra-color-vendor-foreground);
+  --aethra-color-primary: var(--aethra-color-vendor-primary);
+  --aethra-color-primary-hover: var(--aethra-color-vendor-primaryHover);
+  --aethra-color-warning: var(--aethra-color-vendor-warning);
+  --aethra-color-warning-hover: var(--aethra-color-vendor-warningHover);
+  --aethra-color-border: var(--aethra-color-vendor-border);
+  --aethra-color-card: var(--aethra-color-vendor-card);
+  --aethra-color-muted: var(--aethra-color-vendor-muted);
+
+  --aethra-fontFamily-display: var(--aethra-fontFamily-display-vendor);
+  --aethra-fontFamily-ui: var(--aethra-fontFamily-ui-vendor);
+  --aethra-fontFamily-mono: var(--aethra-fontFamily-mono-vendor);
+
+  color-scheme: dark;
+}
+
+/* Admin Portal Theme (Clinical) */
+.theme-admin {
+  --aethra-color-background: var(--aethra-color-admin-background);
+  --aethra-color-foreground: var(--aethra-color-admin-foreground);
+  --aethra-color-primary: var(--aethra-color-admin-primary);
+  --aethra-color-primary-hover: var(--aethra-color-admin-primaryHover);
+  --aethra-color-critical: var(--aethra-color-admin-critical);
+  --aethra-color-critical-hover: var(--aethra-color-admin-criticalHover);
+  --aethra-color-success: var(--aethra-color-admin-success);
+  --aethra-color-success-hover: var(--aethra-color-admin-successHover);
+  --aethra-color-border: var(--aethra-color-admin-border);
+  --aethra-color-card: var(--aethra-color-admin-card);
+  --aethra-color-muted: var(--aethra-color-admin-muted);
+
+  --aethra-fontFamily-display: var(--aethra-fontFamily-display-admin);
+  --aethra-fontFamily-ui: var(--aethra-fontFamily-ui-admin);
+  --aethra-fontFamily-mono: var(--aethra-fontFamily-mono-admin);
+}
+
+/* ============================================================================
+   Utility CSS Variables (for direct use in components)
+   ============================================================================ */
+:root {
+  /* Spacing */
+  --aethra-space-none: var(--aethra-spacing-semantic-none);
+  --aethra-space-xs: var(--aethra-spacing-semantic-xs);
+  --aethra-space-sm: var(--aethra-spacing-semantic-sm);
+  --aethra-space-md: var(--aethra-spacing-semantic-md);
+  --aethra-space-lg: var(--aethra-spacing-semantic-lg);
+  --aethra-space-xl: var(--aethra-spacing-semantic-xl);
+  --aethra-space-2xl: var(--aethra-spacing-semantic-2xl);
+  --aethra-space-3xl: var(--aethra-spacing-semantic-3xl);
+  --aethra-space-4xl: var(--aethra-spacing-semantic-4xl);
+
+  /* Typography */
+  --aethra-text-caption: var(--aethra-fontSize-semantic-caption);
+  --aethra-text-caption-lineHeight: var(--aethra-fontSize-semantic-caption-lineHeight);
+  --aethra-text-body-sm: var(--aethra-fontSize-semantic-body-sm);
+  --aethra-text-body-sm-lineHeight: var(--aethra-fontSize-semantic-body-sm-lineHeight);
+  --aethra-text-body: var(--aethra-fontSize-semantic-body);
+  --aethra-text-body-lineHeight: var(--aethra-fontSize-semantic-body-lineHeight);
+  --aethra-text-body-lg: var(--aethra-fontSize-semantic-body-lg);
+  --aethra-text-body-lg-lineHeight: var(--aethra-fontSize-semantic-body-lg-lineHeight);
+  --aethra-text-heading-sm: var(--aethra-fontSize-semantic-heading-sm);
+  --aethra-text-heading-sm-lineHeight: var(--aethra-fontSize-semantic-heading-sm-lineHeight);
+  --aethra-text-heading: var(--aethra-fontSize-semantic-heading);
+  --aethra-text-heading-lineHeight: var(--aethra-fontSize-semantic-heading-lineHeight);
+  --aethra-text-heading-lg: var(--aethra-fontSize-semantic-heading-lg);
+  --aethra-text-heading-lg-lineHeight: var(--aethra-fontSize-semantic-heading-lg-lineHeight);
+  --aethra-text-heading-xl: var(--aethra-fontSize-semantic-heading-xl);
+  --aethra-text-heading-xl-lineHeight: var(--aethra-fontSize-semantic-heading-xl-lineHeight);
+  --aethra-text-display: var(--aethra-fontSize-semantic-display);
+  --aethra-text-display-lineHeight: var(--aethra-fontSize-semantic-display-lineHeight);
+  --aethra-text-display-lg: var(--aethra-fontSize-semantic-display-lg);
+  --aethra-text-display-lg-lineHeight: var(--aethra-fontSize-semantic-display-lg-lineHeight);
+
+  /* Motion */
+  --aethra-duration-fast: var(--aethra-duration-fast);
+  --aethra-duration-normal: var(--aethra-duration-normal);
+  --aethra-duration-slow: var(--aethra-duration-slow);
+  --aethra-easing-easeOut: var(--aethra-easing-easeOut);
+  --aethra-easing-easeInOut: var(--aethra-easing-easeInOut);
+
+  /* Shadows */
+  --aethra-shadow-card: var(--aethra-shadow-semantic-card);
+  --aethra-shadow-card-hover: var(--aethra-shadow-semantic-card-hover);
+  --aethra-shadow-dropdown: var(--aethra-shadow-semantic-dropdown);
+  --aethra-shadow-modal: var(--aethra-shadow-semantic-modal);
+  --aethra-shadow-toast: var(--aethra-shadow-semantic-toast);
+
+  /* Z-Index */
+  --aethra-z-header: var(--aethra-zIndex-semantic-header);
+  --aethra-z-sidebar: var(--aethra-zIndex-semantic-sidebar);
+  --aethra-z-modal-backdrop: var(--aethra-zIndex-semantic-modal-backdrop);
+  --aethra-z-modal: var(--aethra-zIndex-semantic-modal-content);
+  --aethra-z-popover: var(--aethra-zIndex-semantic-popover);
+  --aethra-z-tooltip: var(--aethra-zIndex-semantic-tooltip);
+  --aethra-z-toast: var(--aethra-zIndex-semantic-toast);
+
+  /* Border Radius */
+  --aethra-radius-button: var(--aethra-borderRadius-semantic-button);
+  --aethra-radius-card: var(--aethra-borderRadius-semantic-card);
+  --aethra-radius-input: var(--aethra-borderRadius-semantic-input);
+  --aethra-radius-badge: var(--aethra-borderRadius-semantic-badge);
+
+  /* Breakpoints */
+  --aethra-breakpoint-sm: var(--aethra-breakpoint-sm);
+  --aethra-breakpoint-md: var(--aethra-breakpoint-md);
+  --aethra-breakpoint-lg: var(--aethra-breakpoint-lg);
+  --aethra-breakpoint-xl: var(--aethra-breakpoint-xl);
+  --aethra-breakpoint-2xl: var(--aethra-breakpoint-2xl);
+}
