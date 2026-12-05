@@ -50,3 +50,10 @@ Thumbs.db
 # Temporary files
 tmp/
 temp/
+
+# Agent configuration
+.agents/
+.codex/
+.claude/
+.superpowers/
+skills-lock.json
